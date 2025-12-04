@@ -1,0 +1,16 @@
+import random
+
+colors = ["red", "blue", "green", "yellow", "orange"]
+
+random_color = random.choice(colors)
+
+if random_color == "red":
+    print("The color is red")
+elif random_color == "blue":
+    print("The color is blue")
+elif random_color == "green":
+    print("The color is green")
+elif random_color == "yellow":
+    print("The color is yellow")
+else:
+    print("The color is orange")
